@@ -3,7 +3,7 @@ Guía de usuario del Sistema de Monitorización para el Sistema Solar Fotovoltai
 
 1. Documentación detallada con explicación del funcionamiento de cada programa/código &rarr; [Enlace](https://github.com/Felipebj18/agente_iot/wiki/Documentaci%C3%B3n-c%C3%B3digo)
 
-2. Cómo crear entities para agregar un microinversor adicional &rarr; Enlace Directo
+2. Cómo crear entities para agregar un microinversor adicional &rarr; [Enlace](https://github.com/Felipebj18/agente_iot/wiki/Creaci%C3%B3n-Entities)
 3. Explicación detallada sobre cómo crear suscripciones
 4. Traspaso del servidor a un servidor de la UPB:
 5. Video de manual de usuario para el funcionamiento de los dashboards en Grafana
