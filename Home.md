@@ -1,7 +1,7 @@
 # Guía de Usuario: Sistema de Monitorización para el Sistema Solar Fotovoltaico
 Guía de usuario del Sistema de Monitorización para el Sistema Solar Fotovoltaico de la UPB. El propósito de esta guía es proporcionar a nuestros clientes las herramientas necesarias para configurar el sistema de acuerdo a sus preferencias y necesidades específicas. A lo largo de esta documentación, exploraremos los siguientes temas clave:
 
-1. Documentación detallada con explicación del funcionamiento de cada programa/código &rarr; [Enlace Directo]((https://github.com/Felipebj18/agente_iot/wiki/Documentaci%C3%B3n-c%C3%B3digo))
+1. Documentación detallada con explicación del funcionamiento de cada programa/código &rarr; [Enlace](https://github.com/Felipebj18/agente_iot/wiki/Documentaci%C3%B3n-c%C3%B3digo)
 
 2. Cómo crear entities para agregar un microinversor adicional &rarr; Enlace Directo
 3. Explicación detallada sobre cómo crear suscripciones
