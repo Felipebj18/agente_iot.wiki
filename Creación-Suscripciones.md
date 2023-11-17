@@ -16,32 +16,48 @@ Para simplificar y facilitar este proceso, empleamos Postman. Postman es una pla
 
 1. **Endpoint para Crear Suscripciones:** Utiliza la URL del servidor Fiware Orion junto con el endpoint 1026/v2/subscriptions para crear una suscripción. `POST http://[ip_servidor]:1026/v2/subscriptions`
 
-2. **Estructura JSON para Crear Suscripciones:** Aquí hay un ejemplo de cómo estructurar la trama JSON para crear una suscripción que monitorea cambios en la entidad "EjemploEntidad". 
+2. **Estructura JSON para Crear Suscripciones:** Aquí hay un ejemplo de cómo estructurar la trama JSON para crear una suscripción que monitorea cambios en la entidades,
 
-## JSON:
+### JSON:
     
-    {
-        "description": "[Descripción de la creación de suscripción]", 
+
+
+    { 
+
+        "description": "[Descripción de la suscripción]", 
         "subject": { 
             "entities": [ 
                 { 
-                    "id": "[EjemploEntidad]", 
-                    "type": "[TuTipoDeEntidad]" 
+                    "id": ".*", 
+                    "type": "[TipoDeEntidad]" 
                 } 
             ], 
             "condition": { 
-                "attrs": "[TuAtributo]", 
-                         "[TuAtributo2]",
-                         "[TuAtributo3]"
+                "attrs": [
+                        "[variable1]",
+                        "[variable2]",
+                        "[variable3]",
+                ] 
             } 
         }, 
         "notification": { 
+            "attrs": [
+                    "id",
+                    "[variable1]",
+                    "[variable2]",
+                    "[variable3]"
+            ]
             "http": { 
-                "url": "http://tu_url_de_notificacion" 
-            }, 
-            "attrs": ["TuAtributo"] 
+                "url": "http://quantumleap:8668/v2/notify" 
+            },
+	    "metadata": [
+       	        "dateCreated",
+    	        "dateModified"
+	    ]
         } 
     } 
 
-
-Asegúrate de reemplazar "EjemploEntidad", "TuTipoDeEntidad", "TuAtributo" y "tu_url_de_notificacion" con los valores específicos de tu entidad y suscripción. 
+Asegúrate de reemplazar todas las variables que aparecen entre [ ] y **NO** modificar ninguna otra variable. Aquí estan las que debes reemplazar:
+* **[Descripción de la suscripción]**: Escribe una descripción de la creación/modificación que harás a la suscripción"
+* **[TuTipoDeEntidad]**: Tipo de entidad (dispositivo) de la suscripción que vas a crear. Recuerda que debes tener la entidad creada antes de crear las suscripciones. Por ejemplo: Fronius
+* [**variablex]:** La/s variable/s o atributos de los dispositivos. Por ejemplo: Frequency, PAC, IAC (asegúrense que sean las mismas variables creadas en las entidades).
