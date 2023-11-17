@@ -1,0 +1,10 @@
+# Guía de Usuario: Sistema de Monitorización para el Sistema Solar Fotovoltaico
+Guía de usuario del Sistema de Monitorización para el Sistema Solar Fotovoltaico de la UPB. El propósito de esta guía es proporcionar a nuestros clientes las herramientas necesarias para configurar el sistema de acuerdo a sus preferencias y necesidades específicas. A lo largo de esta documentación, exploraremos los siguientes temas clave:
+
+1. Documentación detallada con explicación del funcionamiento de cada programa/código
+2. Cómo crear entities para agregar un microinversor adicional:
+3. Explicación detallada sobre cómo crear suscripciones
+4. Traspaso del servidor a un servidor de la UPB:
+5. Video de manual de usuario para el funcionamiento de los dashboards en Grafana
+
+Esta guía está diseñada para guiar en la gestión y optimización del Sistema de Monitorización para el Sistema Solar Fotovoltaico. Siéntase libre de explorar cada sección de acuerdo con sus necesidades específicas.
