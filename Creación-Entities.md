@@ -1,0 +1,6 @@
+# Creación de Entities para Microinversores en Orion Context Broker (OCB)
+En el contexto del Sistema de Monitorización para el Sistema Solar Fotovoltaico, las _entities_ desempeñan un papel esencial en Orion Context Broker (OCB). Las _entities_ son representaciones digitales de objetos físicos o conceptos en el mundo real. En nuestro contexto, cada microinversor está asociado con una _entity_ que encapsula sus características y variables relevantes. La información clave, como el id, tipo de dispositivo y las variables que lee el sensor, se almacenan en estas _entities_, permitiéndonos monitorizar y gestionar cada componente de manera individualizada.
+
+Para crear una nueva _entity_ en Orion, utilizamos un request POST. En el contexto de las solicitudes HTTP, un request POST permite enviar datos al servidor para su procesamiento. En nuestro caso, este request POST se dirige a la URL del servidor Orion, específicamente a [ip_servidor]:1026/v2/entities.
+
+Para simplificar y facilitar este proceso, empleamos Postman. Postman es una plataforma de colaboración para el desarrollo de APIs que permite diseñar, compartir, probar y documentar las APIs de manera eficiente. Con Postman, podemos configurar y enviar fácilmente solicitudes POST a Orion, proporcionando la información necesaria para la creación de nuevas _entities_ de microinversores.
