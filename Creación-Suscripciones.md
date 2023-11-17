@@ -18,7 +18,7 @@ Para simplificar y facilitar este proceso, empleamos Postman. Postman es una pla
 
 2. **Estructura JSON para Crear Suscripciones:** Aquí hay un ejemplo de cómo estructurar la trama JSON para crear una suscripción que monitorea cambios en la entidad "EjemploEntidad". 
 
-` 
+## JSON:
     
     {
         "description": "[Descripción de la creación de suscripción]", 
@@ -42,6 +42,6 @@ Para simplificar y facilitar este proceso, empleamos Postman. Postman es una pla
             "attrs": ["TuAtributo"] 
         } 
     } 
-`
+
 
 Asegúrate de reemplazar "EjemploEntidad", "TuTipoDeEntidad", "TuAtributo" y "tu_url_de_notificacion" con los valores específicos de tu entidad y suscripción. 
